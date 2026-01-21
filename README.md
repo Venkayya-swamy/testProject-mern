@@ -1,4 +1,4 @@
-# 📝 MERN Stack Todo App - Beginner Project
+# 📝 MERN Stack  App
 
 A simple and clean Todo application built with the MERN stack (MongoDB, Express, React, Node.js). Perfect for beginners to learn full-stack development!
 
